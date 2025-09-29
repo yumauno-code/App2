@@ -1,4 +1,4 @@
-package App2_anyGames.src;
+package App2.src;
 import java.util.*;
 public class Kazuate {
 
